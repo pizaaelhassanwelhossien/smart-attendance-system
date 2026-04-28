@@ -2,7 +2,7 @@
   "name": "smart-attendance-system",
   "version": "1.0.0",
   "description": "Smart Attendance & Access System",
-  "homepage": "https://[your-github-username].github.io/[repo-name]",
+  "homepage": "https://pizaaelhassanwelhossien.github.io/smart-attendance-system",
   "scripts": {
     "predeploy": "cd frontend && npm run build",
     "deploy": "gh-pages -d frontend/build"

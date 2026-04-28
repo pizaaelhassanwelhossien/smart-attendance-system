@@ -20,7 +20,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "REACT_APP_PUBLIC_URL=https://pizaaelhassanwelhossien.github.io/smart-attendance-system react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
