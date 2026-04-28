@@ -1,0 +1,13 @@
+{
+  "name": "smart-attendance-system",
+  "version": "1.0.0",
+  "description": "Smart Attendance & Access System",
+  "homepage": "https://[your-github-username].github.io/[repo-name]",
+  "scripts": {
+    "predeploy": "cd frontend && npm run build",
+    "deploy": "gh-pages -d frontend/build"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
